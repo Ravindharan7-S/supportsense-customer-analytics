@@ -1,0 +1,6 @@
+category,total_tickets,resolved_tickets,unresolved_tickets,avg_first_response_min,avg_resolution_hours,avg_csat,sla_breaches,sla_compliance_pct,reopen_rate_pct
+Technical,128,106,22,35.09,23.17,3.12,44,58.49,8.59
+Billing,110,84,26,33.52,18.22,3.38,20,76.19,4.55
+Delivery,101,84,17,34.03,22.84,3.33,36,57.14,0.99
+Product,82,66,16,36.04,17.62,3.3,19,71.21,4.88
+Account,79,64,15,35.33,18.83,3.2,23,64.06,5.06

@@ -1,0 +1,2 @@
+total_tickets,resolved_tickets,unresolved_tickets,open_tickets,in_progress_tickets,pending_customer_tickets,resolution_rate_pct,avg_first_response_minutes,avg_resolution_hours,median_resolution_hours,avg_csat_rating,sla_met_count,sla_breached_count,sla_compliance_pct,reopened_count,reopen_rate_pct
+500,404,96,31,42,23,80.8,34.72,20.48,15.7,3.26,262,142,64.85,25,5.0

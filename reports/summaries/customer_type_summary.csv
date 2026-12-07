@@ -1,0 +1,4 @@
+customer_type,total_tickets,resolved_tickets,unresolved_tickets,avg_first_response_min,avg_resolution_hours,avg_csat,sla_breaches,sla_compliance_pct,reopen_rate_pct
+Returning,278,224,54,33.35,20.43,3.22,79,64.73,3.24
+New,136,106,30,36.9,20.51,3.21,40,62.26,7.35
+Premium,86,74,12,35.71,20.59,3.46,23,68.92,6.98

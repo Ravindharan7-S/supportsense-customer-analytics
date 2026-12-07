@@ -1,0 +1,9 @@
+city,total_tickets,resolved_tickets,unresolved_tickets,avg_first_response_min,avg_resolution_hours,avg_csat,sla_breaches,sla_compliance_pct,reopen_rate_pct
+Hyderabad,68,55,13,34.9,19.46,3.4,14,74.55,2.94
+Bengaluru,67,54,13,37.0,21.83,3.24,18,66.67,2.99
+Pune,66,53,13,35.2,18.07,3.36,16,69.81,9.09
+Kolkata,65,52,13,35.4,24.87,3.21,22,57.69,7.69
+Chennai,63,53,10,32.67,18.46,3.36,16,69.81,4.76
+Delhi,61,50,11,35.34,21.5,3.18,23,54.0,3.28
+Mumbai,59,47,12,35.0,20.33,3.3,16,65.96,1.69
+Coimbatore,51,40,11,31.49,19.12,2.98,17,57.5,7.84

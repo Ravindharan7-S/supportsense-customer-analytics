@@ -1,0 +1,6 @@
+product,total_tickets,resolved_tickets,unresolved_tickets,avg_first_response_min,avg_resolution_hours,avg_csat,sla_breaches,sla_compliance_pct,reopen_rate_pct
+Mobile App,113,91,22,38.73,25.82,3.19,39,57.14,3.54
+Home Appliances,101,82,19,32.17,16.87,3.28,30,63.41,4.95
+Subscription Service,101,85,16,36.01,20.14,3.2,32,62.35,7.92
+Smart Devices,100,79,21,33.66,19.06,3.42,18,77.22,4.0
+Website,85,67,18,32.14,19.73,3.24,23,65.67,4.71

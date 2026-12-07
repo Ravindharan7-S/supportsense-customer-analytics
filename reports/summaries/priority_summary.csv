@@ -1,0 +1,5 @@
+priority,total_tickets,resolved_tickets,unresolved_tickets,avg_first_response_min,avg_resolution_hours,avg_csat,sla_breaches,sla_compliance_pct,reopen_rate_pct,sla_target_hours
+Medium,228,194,34,38.93,22.13,3.18,69,64.43,5.7,24
+High,123,96,27,28.1,9.13,3.34,45,53.12,4.88,8
+Low,122,94,28,36.92,32.22,3.35,20,78.72,3.28,48
+Critical,27,20,7,19.41,3.69,3.25,8,60.0,7.41,4

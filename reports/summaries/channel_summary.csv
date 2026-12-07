@@ -1,0 +1,5 @@
+channel,total_tickets,resolved_tickets,unresolved_tickets,avg_first_response_min,avg_resolution_hours,avg_csat,sla_breaches,sla_compliance_pct,reopen_rate_pct
+Chat,177,141,36,36.07,19.75,3.37,48,65.96,5.08
+Email,138,120,18,32.46,20.04,3.34,43,64.17,3.62
+Phone,123,92,31,35.14,21.59,3.2,31,66.3,6.5
+Web Form,62,51,11,35.08,21.52,2.9,20,60.78,4.84
